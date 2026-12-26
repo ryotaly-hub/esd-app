@@ -14,7 +14,7 @@
 - **ローカル起動**: `npm install`（初回のみ）→ `npm start` → http://localhost:3000/
   - `.env` の `API_KEY` を読んで Gemini を呼ぶ。`.env` が無いと生成ボタンはエラーになる（画面の確認は「API を使わない場合はこちら」→ 回答の貼り付けでもできる）。
   - ポートは環境変数 `PORT` で変えられる。
-- **テスト**: `npm test`（= `bash test.sh`）。偽の Gemini サーバー（3999番）とアプリ（3100番）を起動し、curl で API を検証する。本物の Gemini には接続しない。
+- **テスト**: `npm test`（= `bash test.sh`）。偽の Gemini サーバー（3999番）とアプリ（3110番・3111番）を起動し、curl で API を検証する。本物の Gemini には接続しない。
   - 新しいエンドポイントを足したら、`test.sh` に `assert_eq` を追記する。
 - **ビルド／lint**: 該当コマンド無し。
 

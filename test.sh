@@ -3,7 +3,7 @@
 # 本物の Gemini には接続しない（GEMINI_API_BASE を偽サーバーに向ける）。
 set -u
 
-PORT=3100
+PORT=3110
 MOCK_PORT=3999
 BASE_URL="http://localhost:$PORT"
 PASS=0
